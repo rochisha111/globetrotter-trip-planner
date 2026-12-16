@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 🌍 Background */
+.app {
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ✨ Glass Card */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 30px;
+  width: 85vw;
+  max-width: 1200px;
+  min-height: 70vh;
+  color: #f5f5f5;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+}
+
+/* Headings */
+h1, h2 {
+  text-align: center;
+   color: #000000.
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  color: #333;
+}
+
+/* Button */
+button {
+  margin-top: 15px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Plan Box */
+.plan-box {
+  background: rgba(0,0,0,0.5);
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 10px;
+  white-space: pre-wrap;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* Carbon Card */
+.carbon-card {
+  margin-top: 20px;
+  background: rgba(0,0,0,0.6);
+  padding: 18px;
+  border-radius: 14px;
+  color: #e0ffe0;
+}
+
+.timeline {
+  margin-top: 20px;
+  max-height: 420px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.day-card {
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+  padding: 18px;
+  margin: 15px 0;
+  color: black;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+  border: 1px solid rgba(255,255,255,0.25);
+  font-style: black;
+}
+
+.day-card h3 {
+  font-family: "Trebuchet MS", cursive;
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #ffd166;
+  font-weight: bold;
+}
+
+.day-card p {
+  font-family: "Segoe UI", sans-serif;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.arrow {
+  text-align: center;
+  font-size: 28px;
+  margin: 5px 0;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.logo {
+  width: 220px;
+  display: block;
+  margin: 0 auto 10px;
+}
+.day-card h1,
+.day-card h2,
+.day-card h3 {
+  margin: 5px 0;
+  font-weight: 600;
+}
+
+.day-card p {
+  line-height: 1.5;
+}
